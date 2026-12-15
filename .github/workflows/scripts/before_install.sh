@@ -44,7 +44,7 @@ legacy_component_name: "pulp_hugging_face"
 component_name: "hugging_face"
 component_version: "${COMPONENT_VERSION}"
 pulp_env: {}
-pulp_settings: {"api_root": "/pulp/"}
+pulp_settings: {"ENABLE_V4_API": true, "api_root": "/pulp/"}
 pulp_scheme: "https"
 image:
   name: "pulp"
